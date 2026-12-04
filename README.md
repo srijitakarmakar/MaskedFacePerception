@@ -40,9 +40,7 @@ This dataset/code is licensed under the [Creative Commons Attribution 4.0 Intern
 
 If you use this dataset or code in your research, please cite the following:
 
-Karmakar, S., Das, S., & Das, K. (2026). Visual exposure to masked faces benefits personally familiar but not famous face recognition. *Frontiers in Psychology*, 17, 1671509. https://doi.org/10.3389/fpsyg.2026.1671509
-
-An earlier version of this work was posted as a preprint: Karmakar, S., & Das, K. (2023). Investigating the role of visual experience with face-masks in face recognition during COVID-19 (Version 1). arXiv. [(preprint)](https://doi.org/10.48550/ARXIV.2303.06031)
+Karmakar, S., Das, S., & Das, K. (2026). Visual exposure to masked faces benefits personally familiar but not famous face recognition. *Frontiers in Psychology*, 17, 1671509. https://doi.org/10.3389/fpsyg.2026.1671509 
 
 ## DOIs
 
