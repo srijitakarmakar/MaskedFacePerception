@@ -6,9 +6,9 @@ This repository hosts the data and code supporting [our study](https://doi.org/1
 
 The repository contains raw and processed behavioral and EEG data, experiment codes, as well as codes for reproducing the analysis and figures presented in the manuscript.
 
-The large raw EEG dataset (~15GB) is hosted on Zenodo and can be accessed [here](https://doi.org/10.5281/zenodo.15760254).
+The large raw EEG dataset (~15 GB uncompressed; ~5 GB as five compressed parts) is hosted on Zenodo and can be accessed [here](https://doi.org/10.5281/zenodo.15760254).
 
-The processed EEG data and the behavioral data can be found here.
+The processed EEG data and the behavioral data are in this repository (`EEG Data/` and `Behavioral Data/`); release v1.0 of the repository is archived on Zenodo [here](https://doi.org/10.5281/zenodo.15765139).
 
 ---
 
