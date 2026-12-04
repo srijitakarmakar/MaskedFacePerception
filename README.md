@@ -34,24 +34,57 @@ MaskedFacePerception/
 ```
 
 
+## Citation
+
+If you use this dataset or code in your research, please cite our paper:
+
+Karmakar, S., Das, S., & Das, K. (2026). Visual exposure to masked faces benefits personally familiar but not famous face recognition. *Frontiers in Psychology*, 17, 1671509. https://doi.org/10.3389/fpsyg.2026.1671509
+
+```bibtex
+@article{karmakar2026maskedfaces,
+  title   = {Visual exposure to masked faces benefits personally familiar but not famous face recognition},
+  author  = {Karmakar, Srijita and Das, Subhajit and Das, Koel},
+  journal = {Frontiers in Psychology},
+  volume  = {17},
+  pages   = {1671509},
+  year    = {2026},
+  doi     = {10.3389/fpsyg.2026.1671509}
+}
+```
+
+To cite the code and data themselves (archived on Zenodo):
+
+- **Code and behavioral data** (this repository, release v1.0):
+  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15765139.svg)](https://doi.org/10.5281/zenodo.15765139)
+- **Raw EEG data:**
+  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15760254.svg)](https://doi.org/10.5281/zenodo.15760254)
+
+```bibtex
+@software{karmakar2025maskedfaces_code,
+  title     = {Code and behavioral data for: Visual exposure to masked faces benefits personally familiar but not famous face recognition},
+  author    = {Karmakar, Srijita and Das, Subhajit and Das, Koel},
+  year      = {2025},
+  version   = {v1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.15765139},
+  url       = {https://doi.org/10.5281/zenodo.15765139}
+}
+
+@misc{karmakar2025maskedfaces_eeg,
+  title     = {Raw EEG data for: Visual exposure to masked faces benefits personally familiar but not famous face recognition},
+  author    = {Karmakar, Srijita and Das, Subhajit and Das, Koel},
+  year      = {2025},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.15760254},
+  url       = {https://doi.org/10.5281/zenodo.15760254}
+}
+```
+
 ## License
 
-This dataset/code is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+This dataset and code are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-If you use this dataset or code in your research, please cite the following:
-
-Karmakar, S., Das, S., & Das, K. (2026). Visual exposure to masked faces benefits personally familiar but not famous face recognition. *Frontiers in Psychology*, 17, 1671509. https://doi.org/10.3389/fpsyg.2026.1671509 
-
-## DOIs
-
-- **Behavioral data, code, and analysis scripts:**  
-  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15765139.svg)](https://doi.org/10.5281/zenodo.15765139)
-  Please cite this DOI for the GitHub repository.
-
-- **Raw EEG Dataset:**  
-  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15760254.svg)](https://doi.org/10.5281/zenodo.15760254)
-  Please cite this DOI for the raw EEG dataset.
-
+## Contact
 
 If you have any questions or would like to collaborate, feel free to reach out to me at [srijita@ucsb.edu](mailto:srijita@ucsb.edu).
 
